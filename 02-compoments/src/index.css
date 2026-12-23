@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'helvetica neue';
+  color: #1a1919;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body{
+  background-color: #51b500;
+  color: #050505;
+}
+.card{
+  background-color: rgb(209, 36, 65);
+  border-radius: 10px;
+  margin: 50px;
+  padding: 20px 30px 30px;
+  max-height: 560%;
+  max-width: 650%;
+}
+.nav{
+  background: rgb(30, 0, 255);
+  color: white;
+  font-weight: 400px;
+  font-size: large;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 5px;
+}

@@ -11,7 +11,7 @@ This repository contains my day-to-day React learning and practice code. Each fo
 
 ## How to Run a Project
 
-1. Clone the repository.
+1. Clone the repository..
 2. Open a topic folder in the terminal.
 3. Run the following commands:
 
@@ -21,6 +21,7 @@ This repository contains my day-to-day React learning and practice code. Each fo
 
 4. Open the link shown in the terminal (usually http://localhost:5173).
 
+5. after you seen make sure giving star ✨ 
 ## Tech Stack
 
 - React

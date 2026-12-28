@@ -4,7 +4,7 @@ const Header = () => {
   return (
     <div className={style.header}>
       <h3>prince tech</h3>
-      <button className='btn'>register</button>
+      <button className={style.btn}>register</button>
     </div>
   )
 }

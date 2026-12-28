@@ -1,0 +1,14 @@
+import React from 'react'
+
+const Navbar = () => {
+  return (
+    <div className='flex items-center justify-between py-8 px-18 '>
+      <h4 className='bg-black text-white px-5 uppercase py-3 rounded-full '>Target Audience</h4>
+      <button className='bg-gray-200  px-6 uppercase py-2 rounded-full tracking-widest text-sm'>
+       Digital Banking Platfrom
+      </button>
+    </div>
+  )
+}
+
+export default Navbar

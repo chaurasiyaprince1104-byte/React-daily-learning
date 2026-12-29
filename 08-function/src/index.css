@@ -1,0 +1,20 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.page1{
+  height: 100vh;
+  width: 100%;
+}
+.page2{
+  height: 100vh;
+  width: 100%;
+  background: #222;
+}
+.page3{
+  height: 100vh;
+  width: 100%;
+  background: #333;
+}
